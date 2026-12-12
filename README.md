@@ -10,6 +10,12 @@ Windows desktop application that reads barcode data from a serial port (COM) and
 
 > **Note:** The application interface is in Turkish. Button labels are given in parentheses throughout this README.
 
+### 📸 Screenshots
+
+| Ready to connect | Connected, Enter mode ACTIVE |
+| :---: | :---: |
+| ![Disconnected state](screenshots/01-disconnected.png) | ![Connected state with received barcodes](screenshots/02-connected-enter-active.png) |
+
 ### ✨ Features
 
 - 🔎 Auto-scan and list available COM ports
@@ -143,6 +149,12 @@ Released under the [MIT License](LICENSE).
 Windows üzerinde çalışan bu uygulama, seri porttan (COM) gelen barkod verilerini aktif pencereye klavye girdisi olarak yazar.
 
 > **Not:** Uygulama arayüzü Türkçedir.
+
+### 📸 Ekran Görüntüleri
+
+| Bağlanmaya hazır | Bağlı, Enter modu AKTİF |
+| :---: | :---: |
+| ![Bağlantı yok](screenshots/01-disconnected.png) | ![Bağlı ve barkodlar alınmış](screenshots/02-connected-enter-active.png) |
 
 ### ✨ Özellikler
 
