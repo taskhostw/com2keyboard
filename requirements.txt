@@ -1,0 +1,5 @@
+pyserial
+keyboard
+customtkinter
+pystray
+Pillow
