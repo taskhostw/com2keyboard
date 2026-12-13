@@ -86,3 +86,12 @@ The result is written to `dist\COM2Keyboard.exe`. Unsigned executables that inst
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Author
+
+**Behçet Akbulut**, AI operator and full-stack developer.
+
+- Project page: [behcet.tr/en/projects/com2keyboard](https://behcet.tr/en/projects/com2keyboard)
+- Website: [behcet.tr](https://behcet.tr)
+- LinkedIn: [linkedin.com/in/behcet-akbulut](https://www.linkedin.com/in/behcet-akbulut)
+- GitHub: [github.com/taskhostw](https://github.com/taskhostw)

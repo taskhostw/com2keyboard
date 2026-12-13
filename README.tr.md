@@ -84,3 +84,12 @@ pyinstaller --onefile --noconsole --name COM2Keyboard --collect-all customtkinte
 ## Lisans
 
 [MIT Lisansı](LICENSE) ile yayımlanmıştır.
+
+## Yazar
+
+**Behçet Akbulut**, yapay zekâ ve full-stack yazılım geliştirici.
+
+- Proje sayfası: [behcet.tr/projeler/com2keyboard](https://behcet.tr/projeler/com2keyboard)
+- Web sitesi: [behcet.tr](https://behcet.tr)
+- LinkedIn: [linkedin.com/in/behcet-akbulut](https://www.linkedin.com/in/behcet-akbulut)
+- GitHub: [github.com/taskhostw](https://github.com/taskhostw)
